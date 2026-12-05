@@ -1,0 +1,16 @@
+# General
+debugMode: false
+
+# Cooldown durations in seconds (0 = disabled)
+structureSeconds: 30
+barricadeSeconds: 30
+vehicleSeconds: 30
+
+# Cooldown rules
+blockSalvage: false
+countPlayerDamageOnly: true
+ignoreOwnerDamage: true
+messageCooldownSeconds: 1.5
+
+# Chat icon URL (leave empty to show the player's Steam avatar)
+chatIcon: "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f6e1.png"
