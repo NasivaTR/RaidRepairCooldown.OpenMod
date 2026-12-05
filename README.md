@@ -1,19 +1,19 @@
-# 🔧 RaidRepairCooldown.OpenMod
+# RaidRepairCooldown.OpenMod
 
 **Stop instant repairs during raids: damaged structures, barricades and vehicles stay locked for a while.**
 
 ![OpenMod](https://img.shields.io/badge/OpenMod-3.8%2B-7c3aed?style=for-the-badge) [![NuGet](https://img.shields.io/nuget/v/RaidRepairCooldown.OpenMod?style=for-the-badge&color=16a34a)](https://www.nuget.org/packages/RaidRepairCooldown.OpenMod) [![License](https://img.shields.io/badge/License-MIT-64748b?style=for-the-badge)](https://github.com/NasivaTR/RaidRepairCooldown.OpenMod/blob/main/LICENSE)
 
-[**⬇️ Download**](https://github.com/NasivaTR/RaidRepairCooldown.OpenMod/releases/latest) · [RocketMod version](https://github.com/NasivaTR/RaidRepairCooldown)
+[**Download**](https://github.com/NasivaTR/RaidRepairCooldown.OpenMod/releases/latest) · [RocketMod version](https://github.com/NasivaTR/RaidRepairCooldown)
 
-## ✨ Features
+## Features
 
 - Separate cooldowns for structures, barricades and vehicles.
 - Optionally blocks salvaging during the cooldown.
 - Ignores owner, group, zombie and environmental damage by default.
 - `/repaircd` shows the time left on whatever you look at.
 
-## ⚡ Setup
+## Setup
 
 ```text
 openmod install RaidRepairCooldown.OpenMod
@@ -22,7 +22,7 @@ openmod reload
 
 Settings are created in `OpenMod/plugins/RaidRepairCooldown.OpenMod/`. Manual install: put the DLL files from [Releases](https://github.com/NasivaTR/RaidRepairCooldown.OpenMod/releases/latest) into `OpenMod/plugins/`.
 
-## 🎮 Commands
+## Commands
 
 | Command | Permission | What it does |
 | --- | --- | --- |
@@ -36,7 +36,7 @@ Permission example:
 - RaidRepairCooldown.OpenMod:commands.repaircd
 ```
 
-## ⚙️ Configuration
+## Configuration
 
 `config.yaml`
 
@@ -61,7 +61,7 @@ messageCooldownSeconds: 1.5
 chatIcon: "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f6e1.png"
 ```
 
-## 💬 Translations
+## Translations
 
 `translations.yaml`
 
@@ -77,11 +77,11 @@ target_barricade: "barricade"
 target_vehicle: "vehicle"
 ```
 
-## 📌 Good to Know
+## Good to Know
 
 - A hit cancelled by another plugin *after* this one has seen it may still start a cooldown.
 
-## 🤝 Support & Contact
+## Support & Contact
 
 Discord: `nasiva` · [Report an issue](https://github.com/NasivaTR/RaidRepairCooldown.OpenMod/issues)
 
