@@ -7,7 +7,7 @@
     <AssemblyName>RaidRepairCooldown.OpenMod</AssemblyName>
     <RootNamespace>RaidRepairCooldown.OpenMod</RootNamespace>
     <PackageId>RaidRepairCooldown.OpenMod</PackageId>
-    <Version>1.0.1</Version>
+    <Version>1.0.2</Version>
     <Authors>Nasiva</Authors>
     <Description>Unturned OpenMod plugin that prevents repairing (and optionally salvaging) recently damaged structures, barricades, and vehicles during a raid. Supports per-type timers, owner/group and non-player damage filters, /repaircd inspection, and spam-throttled alerts. Author: Nasiva | Discord: nasiva</Description>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
